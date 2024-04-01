@@ -1,0 +1,2 @@
+The gutter protects your roof by directing water and debris away from the roof and home foundation. To ensure the gutters are working fine – professionals keep them free of leaves, sticks, and other debris. For more information visit us at: 
+https://randysroofing.blogspot.com/2024/03/roof-maintenance-care-tips-to-remember.html
